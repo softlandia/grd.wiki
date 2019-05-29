@@ -1,8 +1,9 @@
-## aIndexedLines
+## indexed lines
 ascii format of lines with index
 
-HEADER: no  
-SEPARATOR: space  
+FORMAT ID: **aIndexedLines**  
+HEADER: **no**  
+SEPARATOR: **space**  
 
 SAMPLE:  
 `7397758.472745	5044558.321537	2263.000000	1  `  
