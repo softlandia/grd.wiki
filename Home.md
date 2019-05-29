@@ -2,5 +2,5 @@
 
 ## formats
 ### lines
-- aIndexedLines		- ASCII, lines with index
+- [aIndexedLines](https://github.com/softlandia/grd/wiki/Indexed-lines)- ASCII, lines with index
 - aParameterizedLines	- ASCII, lines with parameters
