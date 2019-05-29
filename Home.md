@@ -1,4 +1,4 @@
-# Welcome to the grd wiki!
+# grd
 
 ## formats
 ### lines
