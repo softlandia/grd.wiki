@@ -1,4 +1,3 @@
-## indexed lines
 ascii format of lines with index of line
 
 FORMAT ID:&nbsp;**aIndexedLines**  
